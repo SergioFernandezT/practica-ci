@@ -1,0 +1,63 @@
+%PDF-1.4
+%xE2xE3xCFxD3
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 2261 >>
+stream
+q 0.1 0.16 0.28 rg 0 760 595 82 re f Q
+q 1 0.98 0.93 rg 40 665 515 78 re f Q
+q 1 1 1 rg 40 430 515 205 re f Q
+q 1 1 1 rg 40 205 515 195 re f Q
+q 0.94 0.97 0.96 rg 40 55 515 120 re f Q
+BT /F2 24 Tf 1 1 1 rg 50 792 Td (CODE REVIEW - src) Tj ET
+BT /F1 10 Tf 0.82 0.88 0.95 rg 50 774 Td (Resumen ejecutivo de riesgos) Tj ET
+BT /F2 14 Tf 0.75 0.12 0.12 rg 55 716 Td (ESTADO: REQUIERE CORRECCION) Tj ET
+BT /F1 11 Tf 0.2 0.26 0.34 rg 55 690 Td (Se detectaron 2 hallazgos en las reglas de negocio.) Tj ET
+BT /F1 10 Tf 0.2 0.26 0.34 rg 55 675 Td (Prioridad: resolver primero el control de acceso.) Tj ET
+BT /F2 16 Tf 0.1 0.16 0.28 rg 55 612 Td (Hallazgos prioritarios) Tj ET
+BT /F2 12 Tf 0.75 0.12 0.12 rg 55 578 Td (ALTO - Control de acceso incorrecto) Tj ET
+BT /F2 10 Tf 0.1 0.16 0.28 rg 55 555 Td (src/acceso.ts | linea 12) Tj ET
+BT /F1 9 Tf 0.2 0.26 0.34 rg 55 535 Td (Riesgo: suma 1 al cooperativaId del pedido.) Tj ET
+BT /F1 9 Tf 0.2 0.26 0.34 rg 55 520 Td (Esto deniega pedidos propios y puede autorizar cooperativas distintas.) Tj ET
+BT /F1 9 Tf 0.2 0.26 0.34 rg 55 500 Td (Comprobar: vitest src/acceso.test.ts; falla el caso de cooperativa propia.) Tj ET
+BT /F1 9 Tf 0.2 0.26 0.34 rg 55 485 Td (Tambien: usuario 7 / pedido 6 debe devolver false, pero devuelve true.) Tj ET
+BT /F2 12 Tf 0.86 0.55 0.1 rg 55 355 Td (MEDIO - Cantidad negativa aceptada) Tj ET
+BT /F2 10 Tf 0.1 0.16 0.28 rg 55 332 Td (src/stock.ts | linea 2) Tj ET
+BT /F1 9 Tf 0.2 0.26 0.34 rg 55 312 Td (Riesgo: pedido negativo puede considerarse disponible.) Tj ET
+BT /F1 9 Tf 0.2 0.26 0.34 rg 55 292 Td (hayStock\(5, -1\) devuelve true y no existe validacion visible.) Tj ET
+BT /F1 9 Tf 0.2 0.26 0.34 rg 55 272 Td (Comprobar: ejecutar hayStock\(5, -1\); el resultado esperado es false.) Tj ET
+BT /F2 12 Tf 0.12 0.45 0.28 rg 55 148 Td (Seguridad y verificaciones) Tj ET
+BT /F1 9 Tf 0.2 0.26 0.34 rg 55 125 Td (Secretos expuestos: no se encontraron credenciales ni variables sensibles.) Tj ET
+BT /F1 9 Tf 0.2 0.26 0.34 rg 55 108 Td (Errores expuestos: no se encontraron stack traces ni mensajes sensibles.) Tj ET
+BT /F1 9 Tf 0.2 0.26 0.34 rg 55 91 Td (Pruebas: 11 aprobadas y 1 fallida; control de tipos aprobado.) Tj ET
+BT /F1 8 Tf 0.35 0.4 0.46 rg 55 35 Td (Feria Andina - Code Review src) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000023 00000 n 
+0000000072 00000 n 
+0000000129 00000 n 
+0000000265 00000 n 
+0000000335 00000 n 
+0000000410 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2722
+%%EOF
