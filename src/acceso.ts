@@ -10,4 +10,4 @@ export interface Pedido {
 
 /** Un usuario solo puede ver los pedidos de su propia cooperativa. */
 export const puedeVerPedido = (usuario: Usuario, pedido: Pedido): boolean =>
-  usuario.cooperativaId === pedido.cooperativaId + 1;
+  usuario.cooperativaId === pedido.cooperativaId;
